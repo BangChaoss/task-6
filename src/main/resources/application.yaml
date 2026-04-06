@@ -1,0 +1,26 @@
+spring:
+  application:
+    name: task-6
+
+  
+  # H2 Database Connection Settings
+  datasource:
+    url: jdbc:h2:mem:plannerdb
+    driverClassName: org.h2.Driver
+    username: sa
+    password: password
+  
+  jpa:
+    # Hibernate ddl-auto automatically generates SQL tables based on your @Entity classes
+    hibernate:
+      ddl-auto: update
+    # Show SQL queries in the console (useful for debugging)
+    show-sql: true
+    
+  h2:
+    # Enable the H2 Web Console to view your database in the browser
+    console:
+      enabled: true
+      path: /h2-console
+server:
+  port: 8080
